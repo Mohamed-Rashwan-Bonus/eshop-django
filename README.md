@@ -4,6 +4,10 @@ A simple online store built with Django. Customers can browse products, search a
 
 Built as the ITI final project (team of 8).
 
+![E-Shop home page](docs/screenshots/home.png)
+
+![Product listing page](docs/screenshots/shop.png)
+
 ## Features
 
 - Product catalogue with categories, search, filters, and sorting
